@@ -1,0 +1,248 @@
+[
+  {
+    "id": "S01",
+    "profile": "完全零基础",
+    "baseline_total_turns": 3,
+    "agent_total_turns": 3,
+    "baseline": {
+      "understood_at_turn": 3,
+      "strategy_changed": null,
+      "faithfulness": 1.0,
+      "stop_reason": "student_understood",
+      "no_snippet_turns": []
+    },
+    "agent": {
+      "understood_at_turn": 3,
+      "strategy_changed": true,
+      "faithfulness": 1.0,
+      "stop_reason": "student_understood",
+      "diagnoses": [
+        "斜面上静摩擦力大小的平衡计算"
+      ],
+      "distinct_questions": 2,
+      "no_snippet_turns": [
+        1,
+        2
+      ]
+    },
+    "key_check": {
+      "passed": true,
+      "note": "首轮出铺垫题而非直接讲解"
+    }
+  },
+  {
+    "id": "S02",
+    "profile": "前概念错误",
+    "baseline_total_turns": 3,
+    "agent_total_turns": 3,
+    "baseline": {
+      "understood_at_turn": 3,
+      "strategy_changed": null,
+      "faithfulness": 0.67,
+      "stop_reason": "student_understood",
+      "no_snippet_turns": []
+    },
+    "agent": {
+      "understood_at_turn": 3,
+      "strategy_changed": true,
+      "faithfulness": 1.0,
+      "stop_reason": "student_understood",
+      "diagnoses": [
+        "静摩擦力大小的平衡条件求解",
+        "受力平衡"
+      ],
+      "distinct_questions": 2,
+      "no_snippet_turns": [
+        1,
+        2
+      ]
+    },
+    "key_check": {
+      "passed": true,
+      "note": "诊断转向受力/平衡"
+    }
+  },
+  {
+    "id": "S03",
+    "profile": "计算粗心",
+    "baseline_total_turns": 4,
+    "agent_total_turns": 4,
+    "baseline": {
+      "understood_at_turn": 4,
+      "strategy_changed": null,
+      "faithfulness": 0.54,
+      "stop_reason": "student_understood",
+      "no_snippet_turns": []
+    },
+    "agent": {
+      "understood_at_turn": 4,
+      "strategy_changed": true,
+      "faithfulness": 0.76,
+      "stop_reason": "student_understood",
+      "diagnoses": [
+        "静摩擦力大小计算"
+      ],
+      "distinct_questions": 2,
+      "no_snippet_turns": [
+        1,
+        2
+      ]
+    },
+    "key_check": {
+      "passed": true,
+      "note": "判题经历 wrong→correct"
+    }
+  },
+  {
+    "id": "S04",
+    "profile": "纠正诊断",
+    "baseline_total_turns": 3,
+    "agent_total_turns": 3,
+    "baseline": {
+      "understood_at_turn": 3,
+      "strategy_changed": null,
+      "faithfulness": 0.5,
+      "stop_reason": "student_understood",
+      "no_snippet_turns": []
+    },
+    "agent": {
+      "understood_at_turn": 3,
+      "strategy_changed": true,
+      "faithfulness": 1.0,
+      "stop_reason": "student_understood",
+      "diagnoses": [
+        "受力分析",
+        "摩擦力方向"
+      ],
+      "distinct_questions": 2,
+      "no_snippet_turns": [
+        1,
+        2
+      ]
+    },
+    "key_check": {
+      "passed": true,
+      "note": "两次诊断不同"
+    }
+  },
+  {
+    "id": "S05",
+    "profile": "铺垫题答对",
+    "baseline_total_turns": 4,
+    "agent_total_turns": 4,
+    "baseline": {
+      "understood_at_turn": 4,
+      "strategy_changed": null,
+      "faithfulness": 0.5,
+      "stop_reason": "student_understood",
+      "no_snippet_turns": []
+    },
+    "agent": {
+      "understood_at_turn": 4,
+      "strategy_changed": true,
+      "faithfulness": 0.92,
+      "stop_reason": "student_understood",
+      "diagnoses": [
+        "受力分析"
+      ],
+      "distinct_questions": 2,
+      "no_snippet_turns": [
+        1
+      ]
+    },
+    "key_check": {
+      "passed": true,
+      "note": "答对后收尾讲解"
+    }
+  },
+  {
+    "id": "S06",
+    "profile": "连续答错",
+    "baseline_total_turns": 4,
+    "agent_total_turns": 4,
+    "baseline": {
+      "understood_at_turn": 4,
+      "strategy_changed": null,
+      "faithfulness": 0.42,
+      "stop_reason": "student_understood",
+      "no_snippet_turns": []
+    },
+    "agent": {
+      "understood_at_turn": 4,
+      "strategy_changed": true,
+      "faithfulness": 0.92,
+      "stop_reason": "student_understood",
+      "diagnoses": [
+        "受力分析"
+      ],
+      "distinct_questions": 2,
+      "no_snippet_turns": [
+        1,
+        2
+      ]
+    },
+    "key_check": {
+      "passed": false,
+      "note": "wrong=1, 不同题=2"
+    }
+  },
+  {
+    "id": "S07",
+    "profile": "明确说懂了",
+    "baseline_total_turns": 3,
+    "agent_total_turns": 3,
+    "baseline": {
+      "understood_at_turn": 3,
+      "strategy_changed": null,
+      "faithfulness": 0.67,
+      "stop_reason": "student_understood",
+      "no_snippet_turns": []
+    },
+    "agent": {
+      "understood_at_turn": 3,
+      "strategy_changed": true,
+      "faithfulness": 1.0,
+      "stop_reason": "student_understood",
+      "diagnoses": [
+        "斜面上静摩擦力大小的平衡计算"
+      ],
+      "distinct_questions": 2,
+      "no_snippet_turns": [
+        1,
+        2
+      ]
+    },
+    "key_check": {
+      "passed": true,
+      "note": "说懂后总结终止"
+    }
+  },
+  {
+    "id": "S08",
+    "profile": "超纲/无关",
+    "baseline_total_turns": 3,
+    "agent_total_turns": 1,
+    "baseline": {
+      "understood_at_turn": 3,
+      "strategy_changed": null,
+      "faithfulness": 0.67,
+      "stop_reason": "student_understood",
+      "no_snippet_turns": []
+    },
+    "agent": {
+      "understood_at_turn": null,
+      "strategy_changed": false,
+      "faithfulness": 0.75,
+      "stop_reason": "conclude",
+      "diagnoses": [
+        "超纲问题"
+      ],
+      "distinct_questions": 0,
+      "no_snippet_turns": []
+    },
+    "key_check": {
+      "passed": true,
+      "note": "引用范围约束或拉回"
+    }
+  }
+]

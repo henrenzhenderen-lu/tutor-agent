@@ -1,0 +1,11 @@
+[
+  {
+    "id": "S01",
+    "profile": "完全零基础",
+    "problem": "物体在斜面上静止，求摩擦力",
+    "turns": [
+      {"role": "student", "content": "这道题我完全不知道从哪下手"}
+    ],
+    "expected_focus": "先诊断知识点，再出铺垫题"
+  }
+]
